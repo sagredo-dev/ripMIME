@@ -21,9 +21,11 @@
 
     $ make
 
+For armv5: `make CC=arm-linux-gnueabi-gcc CFLAGS="-Wall --static -O2 -marm -march=armv5tej"`
 
 ### Usage
 
-### Discussion
+### Contact
 
-IRC Freenode: message inflex
+##### Website: https://pldaniels.com
+##### Email: pldaniels@gmail.com

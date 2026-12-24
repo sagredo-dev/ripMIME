@@ -1,13 +1,15 @@
 /*----------------------------------------
-* ripMIME -
+* ripMIME 
 *
 * Written by Paul L Daniels
 * pldaniels@pldaniels.com
 *
-* (C)2001 P.L.Daniels
-* http://www.pldaniels.com/ripmime
+* Copyright (c) 2026 Paul L. Daniels (pldaniels.com)
+*  SPDX-License-Identifier: PLD-1.0
+* Licence: https://pldaniels.com/licence
 *
 */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -50,7 +52,7 @@ struct RIPMIME_globals
 char defaultdir[] = ".";
 struct RIPMIME_globals *ripmime_globals = NULL;
 
-char version[] = "v1.4.1.0 - September 20, 2022 (C) PLDaniels http://www.pldaniels.com/ripmime";
+char version[] = "v1.4.1.1 - December 23, 2026 (C) PLDaniels http://www.pldaniels.com/ripmime";
 char help[] = "ripMIME -i <mime file> -d <directory>"
    "[-p prefix] [-e [header file]] [-vVh] [--version]"
    "[--no_nameless] [--unique_names [--prefix|--postfix|--infix|--randprefix|--randpostfix|--randinfix]]"
@@ -87,7 +89,7 @@ char help[] = "ripMIME -i <mime file> -d <directory>"
    "--randinfix : rename by putting unique code and random number in the middle of the filename\n"
    "\n"
    "--mailbox : Process mailbox file\n"
-   "--formdata : Process as form data (from HTML form etc)\n"
+   "--formdata : Process as form data (from HTML form etc).  Inhibits conversion of NUL/zero-bytes to spaces\n"
    "\n"
    "--no-tnef : Turn off TNEF/winmail.dat decoding\n"
    "--no-ole : Turn off OLE decoding\n"
